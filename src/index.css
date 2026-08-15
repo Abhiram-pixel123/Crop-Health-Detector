@@ -1,0 +1,175 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Farmflow Design System — professional agricultural intelligence */
+
+@layer base {
+  :root {
+    /* Surfaces */
+    --background: 90 30% 98%;
+    --foreground: 150 18% 12%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 150 18% 12%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 150 18% 12%;
+
+    /* Primary — deep field green */
+    --primary: 152 48% 28%;
+    --primary-foreground: 90 40% 98%;
+    --primary-glow: 148 45% 40%;
+
+    /* Secondary — warm soil */
+    --secondary: 38 32% 92%;
+    --secondary-foreground: 30 35% 22%;
+
+    /* Accent — sky */
+    --accent: 199 62% 42%;
+    --accent-foreground: 0 0% 100%;
+
+    --success: 145 55% 36%;
+    --success-foreground: 0 0% 100%;
+
+    --warning: 36 88% 46%;
+    --warning-foreground: 0 0% 100%;
+
+    --muted: 90 18% 95%;
+    --muted-foreground: 150 8% 40%;
+
+    --destructive: 5 72% 47%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 120 14% 88%;
+    --input: 120 14% 88%;
+    --ring: 152 48% 28%;
+
+    --radius: 0.7rem;
+
+    /* Data / status accents */
+    --experience: 42 92% 48%;
+    --experience-foreground: 42 40% 12%;
+    --achievement: 268 55% 50%;
+    --achievement-foreground: 0 0% 100%;
+    --level-up: 160 55% 38%;
+    --level-up-foreground: 0 0% 100%;
+
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--primary-glow)));
+    --gradient-hero: linear-gradient(140deg, hsl(152 52% 16%) 0%, hsl(152 45% 24%) 45%, hsl(168 40% 30%) 100%);
+    --gradient-card: linear-gradient(150deg, hsl(0 0% 100%), hsl(90 26% 98%));
+
+    /* Shadows */
+    --shadow-sm: 0 1px 2px hsl(150 20% 12% / 0.05);
+    --shadow-card: 0 6px 24px -12px hsl(150 25% 15% / 0.18);
+    --shadow-primary: 0 12px 30px -14px hsl(var(--primary) / 0.45);
+
+    --transition-smooth: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+
+    --sidebar-background: 152 30% 13%;
+    --sidebar-foreground: 90 20% 92%;
+    --sidebar-primary: 148 50% 45%;
+    --sidebar-primary-foreground: 152 40% 10%;
+    --sidebar-accent: 152 25% 20%;
+    --sidebar-accent-foreground: 90 20% 96%;
+    --sidebar-border: 152 22% 22%;
+    --sidebar-ring: 148 50% 45%;
+  }
+
+
+  .dark {
+    /* Dark Mode - Farm Night Theme */
+    --background: 120 15% 8%;
+    --foreground: 120 20% 95%;
+
+    --card: 120 15% 10%;
+    --card-foreground: 120 20% 95%;
+
+    --popover: 120 15% 10%;
+    --popover-foreground: 120 20% 95%;
+
+    --primary: 120 60% 55%;
+    --primary-foreground: 120 15% 8%;
+    --primary-glow: 120 65% 65%;
+
+    --secondary: 35 20% 15%;
+    --secondary-foreground: 35 30% 85%;
+
+    --accent: 200 75% 65%;
+    --accent-foreground: 200 15% 10%;
+
+    --success: 140 70% 55%;
+    --success-foreground: 140 15% 10%;
+
+    --warning: 35 90% 65%;
+    --warning-foreground: 35 15% 10%;
+
+    --muted: 120 12% 15%;
+    --muted-foreground: 120 15% 65%;
+
+    --destructive: 0 90% 65%;
+    --destructive-foreground: 0 15% 10%;
+
+    --border: 120 15% 20%;
+    --input: 120 15% 18%;
+    --ring: 120 60% 55%;
+
+    --experience: 45 100% 60%;
+    --experience-foreground: 45 15% 10%;
+    --achievement: 280 90% 70%;
+    --achievement-foreground: 0 0% 100%;
+    --level-up: 160 75% 55%;
+    --level-up-foreground: 0 0% 100%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-feature-settings: "rlig" 1, "calt" 1;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, h4 {
+    @apply font-display tracking-tight;
+  }
+}
+
+@layer components {
+  .surface-card {
+    background: var(--gradient-card);
+    box-shadow: var(--shadow-card);
+  }
+
+  .hero-surface {
+    background: var(--gradient-hero);
+  }
+}
+
+@layer base {
+
+
+  /* Custom scrollbar */
+  ::-webkit-scrollbar {
+    width: 8px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: hsl(var(--muted));
+    border-radius: 4px;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: hsl(var(--primary));
+    border-radius: 4px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: hsl(var(--primary-glow));
+  }
+}

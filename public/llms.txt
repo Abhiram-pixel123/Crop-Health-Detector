@@ -1,0 +1,9 @@
+# Farmflow
+
+> Gamified, AI-powered plant health assistant that detects crop diseases from photos, recommends pesticides based on weather and climate, and helps farmers track plant care progress in multiple languages.
+
+Farmflow lets farmers upload a plant photo to diagnose diseases, compare day-to-day leaf changes, and receive treatment suggestions. It also surfaces weather-aware pesticide guidance and gamified progress (levels, XP, achievements) to encourage consistent crop monitoring.
+
+## Pages
+
+- [Home](/): AI disease detection, pesticide recommendations, weather insights, and gamified farming progress dashboard.
